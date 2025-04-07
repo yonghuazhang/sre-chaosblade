@@ -45,7 +45,7 @@ BUILD_ARM_IMAGE_PATH=build/image/blade_arm
 BUILD_TARGET_CACHE=$(BUILD_TARGET)/cache
 
 # chaosblade-exec-os
-BLADE_EXEC_OS_PROJECT=https://github.com/chaosblade-io/chaosblade-exec-os.git
+BLADE_EXEC_OS_PROJECT=git@github.gopayinc.com.cn:SRE/sre-chaosblade-exec-os.git
 BLADE_EXEC_OS_BRANCH=master
 
 # chaosblade-exec-middleware
@@ -57,19 +57,19 @@ BLADE_EXEC_CLOUD_PROJECT=https://github.com/chaosblade-io/chaosblade-exec-cloud.
 BLADE_EXEC_CLOUD_BRANCH=main
 
 # chaosblade-exec-cri
-BLADE_EXEC_CRI_PROJECT=https://github.com/chaosblade-io/chaosblade-exec-cri.git
-BLADE_EXEC_CRI_BRANCH=main
+BLADE_EXEC_CRI_PROJECT=git@github.gopayinc.com.cn:SRE/sre-chaosblade-exec-cri.git
+BLADE_EXEC_CRI_BRANCH=master
 
 # chaosblade-exec-kubernetes
-BLADE_OPERATOR_PROJECT=https://github.com/chaosblade-io/chaosblade-operator.git
+BLADE_OPERATOR_PROJECT=git@github.gopayinc.com.cn:SRE/sre-chaosblade-operator.git
 BLADE_OPERATOR_BRANCH=master
 
 # chaosblade-exec-jvm
-BLADE_EXEC_JVM_PROJECT=https://github.com/chaosblade-io/chaosblade-exec-jvm.git
+BLADE_EXEC_JVM_PROJECT=git@github.gopayinc.com.cn:SRE/sre-chaosblade-exec-jvm.git
 BLADE_EXEC_JVM_BRANCH=master
 
 # chaosblade-exec-cplus
-BLADE_EXEC_CPLUS_PROJECT=https://github.com/chaosblade-io/chaosblade-exec-cplus.git
+BLADE_EXEC_CPLUS_PROJECT=git@github.gopayinc.com.cn:SRE/sre-chaosblade-exec-cplus.git
 BLADE_EXEC_CPLUS_BRANCH=master
 
 # cri yaml
@@ -95,7 +95,7 @@ help:
 	@awk 'BEGIN {FS = ":.*##"; printf "\nUsage:\n  make \033[36m<target>...\033[0m\n"} /^[a-zA-Z0-9_-]+:.*?##/ { printf "  \033[36m%-20s\033[0m  %s\n", $$1, $$2 } /^##@/ { printf "\n\033[1m%s\033[0m\n", substr($$0, 5) } ' $(MAKEFILE_LIST)
 
 ##@ Build
-build: pre_build cli nsexec os cloud middleware cri cplus java kubernetes package check_yaml  ## Build all scenarios
+build: pre_build cli nsexec os cri cplus java kubernetes package  ## Build all scenarios
 #build: pre_build cli nsexec os cloud middleware cri cplus java kubernetes upx package check_yaml  ## Build all scenarios
 
 # for example: make build_with cli
