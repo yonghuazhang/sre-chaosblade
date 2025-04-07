@@ -1,11 +1,5 @@
-FROM alpine:3.19
-LABEL maintainer="Changjun Xiao"
-
-RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.ustc.edu.cn/g' /etc/apk/repositories
-
-# The image is chaosblade image
-RUN apk --no-cache add --update iproute2 bash util-linux curl fuse coreutils \
-    && mkdir -p /lib/modules/$(uname -r)
+FROM jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_chaos:v0.0.1
+LABEL maintainer="yonghzhang"
 
 ARG BLADE_VERSION=0.0.1
 
