@@ -1,0 +1,18 @@
+kind: pipeline
+type: docker
+name: build sre-chaosblade
+
+steps:
+  - name: build docker
+    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java8_go:v0.0.1
+    privileged: true
+    commands:
+      - make build && make build_image
+
+trigger:
+  when:
+    branch:
+      - main
+      - dev
+    event:
+      - push
