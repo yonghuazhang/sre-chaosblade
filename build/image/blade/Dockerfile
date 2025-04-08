@@ -3,6 +3,6 @@ LABEL maintainer="yonghzhang"
 ENV CHAOSBLADE_HOME /opt/chaosblade
 WORKDIR ${CHAOSBLADE_HOME}
 
-COPY target/chaosblade-* ${CHAOSBLADE_HOME}
+ADD target/chaosblade-* ${CHAOSBLADE_HOME}
 ENV PATH ${CHAOSBLADE_HOME}:${PATH}
 CMD ["sh", "-c", "tail -f /dev/null"]
