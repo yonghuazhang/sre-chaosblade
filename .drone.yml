@@ -11,15 +11,13 @@ steps:
   - name: push image
     image: jfrog.gopayinc.com.cn/registry/sre/drone/plugins/docker
     privileged: true
-    commands:
-      - docker build --build-arg=BLADE_VERSION=${BLADE_VERSION} .
     depends_on:
       - "build"
     settings:
       registry: jfrog.gopayinc.com.cn
       repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
       tags:
-        - ${BLADE_VERSION}_${DRONE_COMMIT_SHA:0:8}
+        - 1.7.4
       dockerfile: build/image/blade/Dockerfile
       username:
         from_secret: jfrog-username
