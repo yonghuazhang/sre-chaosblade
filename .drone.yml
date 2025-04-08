@@ -3,11 +3,27 @@ type: docker
 name: build sre-chaosblade
 
 steps:
-  - name: build docker
+  - name: build
     image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java8_go:v0.0.2
     privileged: true
     commands:
-      - make build && make build_image
+      - make build
+  - name: push image
+    image: jfrog.gopayinc.com.cn/registry/sre/drone/plugins/docker
+    dockerfile: build/image/blade/Dockerfile
+    depends_on:
+      - "build"
+    settings:
+      registry: jfrog.gopayinc.com.cn
+      repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
+      tags:
+        - ${BLADE_VERSION}_${DRONE_COMMIT_SHA:0:8}
+      username:
+        from_secret: jfrog-username
+      password:
+        from_secret: jfrog-password
+      insecure: true
+      daemon_off: true
 trigger:
   when:
     branch:
