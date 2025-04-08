@@ -10,11 +10,9 @@ steps:
       - make build
   - name: push image
     image: jfrog.gopayinc.com.cn/registry/sre/drone/plugins/docker
-    environment:
-      BLADE_VERSION: 1.7.4
     privileged: true
     commands:
-      - docker build --build-arg=BLADE_VERSION=${BLADE_VERSION}
+      - docker build --build-arg=BLADE_VERSION=${BLADE_VERSION} .
     depends_on:
       - "build"
     settings:
