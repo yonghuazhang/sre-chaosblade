@@ -19,7 +19,7 @@ package cmd
 import (
 	"testing"
 
-	"github.com/chaosblade-io/chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
 )
 
 func TestPrepareJvmCommand_insertPrepareRecord(t *testing.T) {

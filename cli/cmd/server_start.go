@@ -19,16 +19,16 @@ package cmd
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"net/http"
 	"os"
 	"path"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 const startServerKey = "blade server start --nohup"

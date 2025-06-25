@@ -22,14 +22,12 @@ import (
 	"os"
 	"path"
 
-	"github.com/chaosblade-io/chaosblade-exec-cri/exec"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
-
-	"github.com/chaosblade-io/chaosblade/cli/cmd"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-exec-cri/exec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
-var version = "1.7.4"
+var version = "1.7.5"
 
 func main() {
 

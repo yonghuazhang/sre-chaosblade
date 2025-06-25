@@ -17,7 +17,7 @@
 package kubernetes
 
 import (
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 type CommandModelSpec struct {

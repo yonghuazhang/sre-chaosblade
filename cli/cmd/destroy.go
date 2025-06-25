@@ -19,17 +19,17 @@ package cmd
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"strconv"
 	"strings"
 
-	"github.com/chaosblade-io/chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-operator/pkg/apis/chaosblade/v1alpha1"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade/data"
-	"github.com/chaosblade-io/chaosblade/exec/kubernetes"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/exec/kubernetes"
 )
 
 const (
@@ -158,7 +158,7 @@ func (dc *DestroyCommand) destroyExperimentByUid(model *data.ExperimentModel, ui
 	return spec.ReturnSuccess(expModel), nil
 }
 
-//destroyK8sExperimentWithoutRecord deletes chaosblade resources by name in the cluster.
+// destroyK8sExperimentWithoutRecord deletes chaosblade resources by name in the cluster.
 func (dc *DestroyCommand) destroyK8sExperimentWithoutRecord(uid string) (*spec.Response, error) {
 	if uid == "" || dc.kubeconfig == "" {
 		return nil, spec.ResponseFailWithFlags(spec.ParameterLess,

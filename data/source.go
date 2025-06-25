@@ -20,13 +20,13 @@ import (
 	"context"
 	"database/sql"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"path"
 	"sync"
 	"unicode"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	_ "github.com/mattn/go-sqlite3"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 const dataFile = "chaosblade.dat"

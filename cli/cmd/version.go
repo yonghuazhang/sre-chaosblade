@@ -19,7 +19,7 @@ package cmd
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/chaosblade-io/chaosblade/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/version"
 )
 
 type VersionCommand struct {

@@ -17,7 +17,7 @@ They normally take the following responsibilities:
 
 - Classify GitHub issues and perform pull request reviews for other maintainers and the community.
 
-- During GitHub issue classification, apply all applicable [labels](https://github.com/chaosblade-io/chaosblade/labels)
+- During GitHub issue classification, apply all applicable [labels](https://github.gopayinc.com.cn/SRE/sre-chaosblade/labels)
   to each new issue. Labels are extremely useful for follow-up of future issues. Which labels to apply
   is somewhat subjective so just use your best judgment.
 
@@ -76,7 +76,7 @@ Release steps:
 - Make sure that all the merged PRs are associated with the correct Milestone.
 - Run git tag --sign vX.Y.Z-beta.W .
 - Run git push UPSTREAM vX.Y.Z-beta.W .
-- Wait for the Release action on GitHub Actions to complete. A draft release will appear in https://github.com/chaosblade-io/chaosblade/releases .
+- Wait for the Release action on GitHub Actions to complete. A draft release will appear in https://github.gopayinc.com.cn/SRE/sre-chaosblade/releases .
 - Add release notes in the draft release, to explain the changes and show appreciation to the contributors. Make sure to fulfill the Release manager: [ADD YOUR NAME HERE] (@[ADD YOUR GITHUB ID HERE]) line with your name. e.g., Release manager: MandssS (@MandssS) .
 - Click the Set as a pre-release checkbox if this release is a beta (or alpha, RC).
 - Click the Publish release button.

@@ -20,8 +20,8 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
 	"github.com/shirou/gopsutil/process"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"os/exec"
 	"path"
 	"strconv"
@@ -29,12 +29,12 @@ import (
 
 	"github.com/spf13/pflag"
 
-	"github.com/chaosblade-io/chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 // CreateCommand for create experiment
@@ -266,7 +266,7 @@ func (cc *CreateCommand) actionPostRunEFunc(actionCommand *actionCommand) func(c
 			}
 
 			if timeout > 0 && actionCommand.uid != "" {
-				// fix https://github.com/chaosblade-io/chaosblade-operator/issues/34
+				// fix https://github.gopayinc.com.cn/SRE/sre-chaosblade-operator/issues/34
 				if actionCommand.expModel.Scope == "container" || actionCommand.expModel.Scope == "pod" {
 					timeout = timeout + 60
 				}

@@ -24,13 +24,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 
-	"github.com/chaosblade-io/chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
 )
 
 const DefaultUri = "sandbox/" + DefaultNamespace + "/module/http/chaosblade"

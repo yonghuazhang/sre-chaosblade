@@ -18,14 +18,14 @@ package cmd
 
 import (
 	"context"
-	"github.com/chaosblade-io/chaosblade-spec-go/log"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/log"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 
-	"github.com/chaosblade-io/chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
 )
 
 const (

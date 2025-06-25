@@ -21,12 +21,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/channel"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/channel"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
-	"github.com/chaosblade-io/chaosblade/exec/cplus"
-	"github.com/chaosblade-io/chaosblade/exec/jvm"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/exec/cplus"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/exec/jvm"
 )
 
 type RevokeCommand struct {

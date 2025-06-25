@@ -1,4 +1,4 @@
-遵循此模型，可以简单明了的执行一次混沌实验，控制实验的最小爆炸半径。并且可以方便快捷的扩展新的实验场景或者增强现有场景。[chaosblade](https://github.com/chaosblade-io/chaosblade) 和 [chaosblade-exec-jvm](https://github.com/chaosblade-io/chaosblade-exec-jvm) 工程都根据此模型实现。
+遵循此模型，可以简单明了的执行一次混沌实验，控制实验的最小爆炸半径。并且可以方便快捷的扩展新的实验场景或者增强现有场景。[chaosblade](https://github.gopayinc.com.cn/SRE/sre-chaosblade) 和 [chaosblade-exec-jvm](https://github.gopayinc.com.cn/SRE/sre-chaosblade-exec-jvm) 工程都根据此模型实现。
 
 # 模型定义
 
@@ -39,7 +39,7 @@ Toolkit.
 # chaosblade 模型实现
 
 ## chaosblade cli 调用
-针对上述例子，chaosblade 调用命令是： 
+针对上述例子，chaosblade 调用命令是：
 ```
 blade create dubbo delay --time 3000 --consumer --service com.example.HelloService --version 1.0.0
 ```
@@ -191,5 +191,5 @@ func (*DelayActionSpec) Executor(channel exec.Channel) exec.Executor {
 
 
 # 文档贡献者
-[@xcaspar](https://github.com/xcaspar)  
+[@xcaspar](https://github.com/xcaspar)
 [@Cenyol](https://github.com/Cenyol)

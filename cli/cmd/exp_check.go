@@ -19,10 +19,10 @@ import (
 	"fmt"
 	"path"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
-	specutil "github.com/chaosblade-io/chaosblade-spec-go/util"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
+	specutil "github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 
-	"github.com/chaosblade-io/chaosblade/version"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/version"
 )
 
 var AllCheckModels *spec.Models

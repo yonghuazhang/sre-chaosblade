@@ -19,8 +19,8 @@ package cmd
 import (
 	"os"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
 type Cli struct {

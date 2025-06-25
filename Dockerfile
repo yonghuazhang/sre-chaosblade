@@ -1,7 +1,7 @@
 FROM jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java8_go:v0.0.1 AS builder
 LABEL maintainer="yonghzhang"
 
-ARG BLADE_VERSION=1.7.4
+ARG BLADE_VERSION=1.7.5
 
 ENV CC /usr/local/musl/bin/musl-gcc
 ENV GOOS linux

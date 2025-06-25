@@ -21,12 +21,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/util"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 
-	"github.com/chaosblade-io/chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
 
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
 	"github.com/spf13/cobra"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 )
 
 // Command is cli command interface
@@ -133,7 +133,7 @@ func (bc *baseCommand) generateUid() (string, error) {
 	return bc.generateUid()
 }
 
-//AddCommand is add child command to the parent command
+// AddCommand is add child command to the parent command
 func (bc *baseCommand) AddCommand(child Command) {
 	child.Init()
 	childCmd := child.CobraCmd()

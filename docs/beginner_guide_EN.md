@@ -2,7 +2,7 @@ Welcome to the chaosblade project! this article will take you through the chaosb
 
 # Download chaosblade
 
-Get the latest [release](https://github.com/chaosblade-io/chaosblade/releases) package of chaosblade, currently supported by linux/amd64 and darwin/64, and download the package for the corresponding platform.
+Get the latest [release](https://github.gopayinc.com.cn/SRE/sre-chaosblade/releases) package of chaosblade, currently supported by linux/amd64 and darwin/64, and download the package for the corresponding platform.
 
 Just download and unzip it, no need to compile.
 
@@ -65,20 +65,20 @@ CPU usage: 93.79% user, 6.20% sys, 0.0% idle
 
 At this point the command is in effect, **Stop Chaos Experiment** and execute;
 ```
-./blade destroy 7c1f7afc281482c8 
+./blade destroy 7c1f7afc281482c8
 ```
 
 The following result is returned to indicate the success of the stop experiment:
 ```
-CPU usage: 6.36% user, 4.74% sys, 88.88% idle 
+CPU usage: 6.36% user, 4.74% sys, 88.88% idle
 ```
 
 A CPU full load walkthrough is completed.
 
 ## Your second chaos experiment
-For this experiment, we walk through the Dubbo application, and our requirement is that the consumer calls the hello interface under the com.alibaba.demo.HelloService service with a delay of 3 seconds. Next, we download the Dubbo demo we need. 
+For this experiment, we walk through the Dubbo application, and our requirement is that the consumer calls the hello interface under the com.alibaba.demo.HelloService service with a delay of 3 seconds. Next, we download the Dubbo demo we need.
 
-[dubbo-provider](https://chaosblade.oss-cn-hangzhou.aliyuncs.com/demo/dubbo-provider-1.0-SNAPSHOT.jar)  
+[dubbo-provider](https://chaosblade.oss-cn-hangzhou.aliyuncs.com/demo/dubbo-provider-1.0-SNAPSHOT.jar)
 [dubbo-consumer](https://chaosblade.oss-cn-hangzhou.aliyuncs.com/demo/dubbo-consumer-1.0-SNAPSHOT.jar)
 
 After downloading, execute the following command to start the application. Note that you must start `dubbo-provider` first, and then `dubbo-consumer`:
@@ -108,7 +108,7 @@ The following results are returned to indicate successful experiment preparation
 ```
 We start implementing chaos experiments, and our requirement is that consumer calls to the `hello` interface under the `com.alibaba.demo.HelloService` service are delayed by 3 seconds.
 We execute `. /blade create dubbo delay -h` command to see the command usage for the dubbo call delay:
-``` 
+```
 Usage:
   blade create dubbo delay
 
@@ -183,7 +183,7 @@ The following result is returned, indicating successful execution of the experim
 ```
 Stop this trial, access the request again and verify that it is restored.
 ```
-./blade destroy 09dd96f4c062df69 
+./blade destroy 09dd96f4c062df69
 
 ```
 Finally, we undo the preparation for the experiment we just did, i.e., uninstall the Java Agent.
@@ -212,11 +212,11 @@ If you can't find the UID returned by the previous prepare, execute `. /blade st
 
 # FAQ
 ### How to get the latest version
-Every time chaosblade is released, the related changelog and the new version of the package will be synchronized to RELEASE, which can be downloaded at [this address](https://github.com/chaosblade-io/chaosblade/releases).
+Every time chaosblade is released, the related changelog and the new version of the package will be synchronized to RELEASE, which can be downloaded at [this address](https://github.gopayinc.com.cn/SRE/sre-chaosblade/releases).
 
 ### Is there a support plan for the Windows platform
 There is no support plan, but you are welcome to raise relevant support issues, the community will decide whether to support according to your needs.
 
-### Executing the blade command reports an error: exec format error or cannot execute binary file 
+### Executing the blade command reports an error: exec format error or cannot execute binary file
 
-This problem is caused by an incompatibility between the chaosblade package and the running platform. Please inform us about the problem by mentioning [ISSUE](https://github.com/chaosblade-io/chaosblade/issues), and mark the issue with the downloaded chaosblade package version and The operating system version information is indicated in the issue.
+This problem is caused by an incompatibility between the chaosblade package and the running platform. Please inform us about the problem by mentioning [ISSUE](https://github.gopayinc.com.cn/SRE/sre-chaosblade/issues), and mark the issue with the downloaded chaosblade package version and The operating system version information is indicated in the issue.

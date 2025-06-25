@@ -111,8 +111,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/chaosblade-io/chaosblade/data"
-	"github.com/chaosblade-io/chaosblade/util"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/data"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/util"
 
 	"github.com/sirupsen/logrus"
 	"github.com/spf13/cobra"

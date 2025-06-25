@@ -4,7 +4,7 @@
 # It will create an rpm package of the blade tool and save it to the current directory.
 # The script will also check if the blade tool is installed and if not, it will install it.
 PACKAGE_NAME="chaosblade"
-PACKAGE_VERSION="1.7.4"
+PACKAGE_VERSION="1.7.5"
 TAR_FILE="${PACKAGE_NAME}-${PACKAGE_VERSION}.tar.gz"
 BUILD_DIR="/tmp/${PACKAGE_NAME}-build"
 RPM_OUTPUT_DIR="$(pwd)/rpms"
@@ -34,7 +34,7 @@ Release:        1%{?dist}
 Summary:        Chaos engineering tool for testing system resilience
 
 License:        Apache-2.0
-URL:            https://github.com/chaosblade-io/chaosblade
+URL:            https://github.gopayinc.com.cn/SRE/sre-chaosblade
 Source0:        %{name}-%{version}.tar.gz
 
 BuildArch:      x86_64

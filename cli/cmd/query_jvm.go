@@ -19,11 +19,11 @@ package cmd
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
 	"github.com/spf13/cobra"
 
-	"github.com/chaosblade-io/chaosblade/exec/jvm"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/exec/jvm"
 )
 
 type QueryJvmCommand struct {
@@ -37,7 +37,7 @@ func (qjc *QueryJvmCommand) Init() {
 		Long:  "Query hit counts of the specify experiment",
 		Args:  cobra.ExactArgs(1),
 		RunE: func(cmd *cobra.Command, args []string) error {
-			ctx := context.WithValue(context.Background(), spec.Uid,  args[0])
+			ctx := context.WithValue(context.Background(), spec.Uid, args[0])
 			return qjc.queryJvmExpStatus(ctx, cmd)
 		},
 		Example: qjc.queryJvmExample(),

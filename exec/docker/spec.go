@@ -16,7 +16,7 @@
 
 package docker
 
-import "github.com/chaosblade-io/chaosblade-spec-go/spec"
+import "github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
 type CommandModelSpec struct {
 	spec.BaseExpModelCommandSpec

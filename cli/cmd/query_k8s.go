@@ -19,11 +19,11 @@ package cmd
 import (
 	"context"
 	"fmt"
-	"github.com/chaosblade-io/chaosblade-spec-go/spec"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/spec"
 
 	"github.com/spf13/cobra"
 
-	"github.com/chaosblade-io/chaosblade/exec/kubernetes"
+	"github.gopayinc.com.cn/SRE/sre-chaosblade/exec/kubernetes"
 )
 
 type QueryK8sCommand struct {

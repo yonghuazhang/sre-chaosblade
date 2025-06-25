@@ -1,4 +1,4 @@
-Following this model, it is straightforward to perform a chaos experiment and control the minimum explosion radius of the experiment.The [chaosblade](https://github.com/chaosblade-io/chaosblade) and [chaosblade-exec-jvm](https://github.com/chaosblade-io/chaosblade-exec-jvm) projects are implemented according to this model.
+Following this model, it is straightforward to perform a chaos experiment and control the minimum explosion radius of the experiment.The [chaosblade](https://github.gopayinc.com.cn/SRE/sre-chaosblade) and [chaosblade-exec-jvm](https://github.gopayinc.com.cn/SRE/sre-chaosblade-exec-jvm) projects are implemented according to this model.
 
 ## Model Definition
 Before giving the model discuss the problem of implementing a chaos experiment explicitly.
@@ -7,7 +7,7 @@ Before giving the model discuss the problem of implementing a chaos experiment e
 - What is the scope of the chaos experiment
 - What are the specific experiments to be performed
 - What are the matching conditions for the experiment to be effective?
-  
+
 For example, an application on a 10.0.0.1 machine with an IP address of 10.0.0.1 calls the com.example.HelloService@1.0.0 Dubbo service with a latency of 3s. Based on the list of problems above, the first thing that is clear is that you want to experiment with Dubbo component chaos, implementing the experiment on a single 10.0.0.1 machine, calling com. example.HelloService@1.0.0 service to simulate a 3s delay. By specifying the above, you can precisely implement a chaos experiment by abstracting the following model:
 
 <img width="572" alt="fault-injection model" src="https://user-images.githubusercontent.com/3992234/55319674-fd73b100-54a7-11e9-8a8c-15d0fb8f2758.png">
@@ -26,7 +26,7 @@ Toolkit.
     dubbo.
     // Scope
     host("1.0.0.1").
-    // Matcher 
+    // Matcher
     consumer().
     // Matcher
     service("com.example.HelloService").
@@ -47,7 +47,7 @@ blade create dubbo delay --time 3000 --consumer --service com.example.HelloServi
 - ```delay```: The action in the model that executes the delayed walkthrough scenario.
 - ```--time```: action argument in the model, referring to the delay time.
 - ```--consumer```, ```--service```, ```--version```: matchers in the model, experimental rule matchers.
-  
+
 **Note**: Since chaosblade is a tool that executes on a single machine, the scope in the chaos experiment model defaults to the local machine and no further declarations are shown.
 
 ## Chaosblade model structure diagram
@@ -65,7 +65,7 @@ type ExpModelCommandSpec interface {
 	// List of supported scenarios
 	Actions() []ExpActionCommandSpec
 
-	// ... 
+	// ...
 }
 ```
 **Note**: Definition of a component chaos experiment model with component names and a list of supported experiment scenarios.
@@ -190,6 +190,6 @@ Application-level generic failure scenarios.
 * try-catch block exceptions
 
 ## Document Contributors
-[@xcaspar](https://github.com/xcaspar)  
+[@xcaspar](https://github.com/xcaspar)
 [@Cenyol](https://github.com/Cenyol)
 [@Super-long](https://github.com/Super-long)
