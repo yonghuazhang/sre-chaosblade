@@ -4,7 +4,7 @@ name: build sre-chaosblade
 
 steps:
   - name: build
-    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java8_go:v0.0.2
+    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java17_go:v0.0.1
     privileged: true
     commands:
       - make build
@@ -17,7 +17,7 @@ steps:
       registry: jfrog.gopayinc.com.cn
       repo: jfrog.gopayinc.com.cn/registry/sre/chaosblade/chaosblade-tool
       tags:
-        - 1.7.4
+        - 1.7.5
       dockerfile: build/image/blade/Dockerfile
       username:
         from_secret: jfrog-username
