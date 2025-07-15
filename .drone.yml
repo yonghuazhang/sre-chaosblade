@@ -4,7 +4,7 @@ name: build sre-chaosblade
 
 steps:
   - name: build
-    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java17_go:v0.0.1
+    image: jfrog.gopayinc.com.cn/registry/sre/ubuntu/ubuntu_java17_go:v0.0.2
     privileged: true
     commands:
       - make build
