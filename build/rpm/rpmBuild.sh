@@ -4,7 +4,7 @@
 # It will create an rpm package of the blade tool and save it to the current directory.
 # The script will also check if the blade tool is installed and if not, it will install it.
 PACKAGE_NAME="chaosblade"
-PACKAGE_VERSION="1.7.5"
+PACKAGE_VERSION="1.7.6"
 TAR_FILE="${PACKAGE_NAME}-${PACKAGE_VERSION}.tar.gz"
 BUILD_DIR="/tmp/${PACKAGE_NAME}-build"
 RPM_OUTPUT_DIR="$(pwd)/rpms"

@@ -27,7 +27,7 @@ import (
 	"github.gopayinc.com.cn/SRE/sre-chaosblade-spec-go/util"
 )
 
-var version = "1.7.5"
+var version = "1.7.6"
 
 func main() {
 
